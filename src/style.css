@@ -1,0 +1,56 @@
+:root{color-scheme:dark;--ink:#151511;--panel:#202019;--surface:#27271e;--line:#454332;--text:#f4eedf;--muted:#c6bea5;--gold:#e7c578;--accent:#242014;--error:#ffb5a0;font:16px/1.5 'Avenir Next','Trebuchet MS',sans-serif;background:var(--ink);color:var(--text)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(ellipse at 12% 0%,#333023 0%,transparent 48rem);min-height:100vh}
+main,noscript{display:block;max-width:1050px;margin:auto;padding:42px 22px 62px}
+h1,h2,h3,p{margin:0 0 .65rem}
+h1{font:normal clamp(3.3rem,9vw,6.6rem)/.92 Georgia,serif;letter-spacing:-.07em}
+h2{font:normal 1.9rem/1.08 Georgia,serif;letter-spacing:-.035em}
+h3{font-size:1rem}
+a{color:var(--gold);text-underline-offset:.2em}
+small,.muted{color:var(--muted)}
+small{display:block}
+.eyebrow,.badge,summary{font-size:.74rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.eyebrow{color:var(--gold)}
+.intro{display:flex;gap:22px;justify-content:space-between;align-items:flex-end;padding:12px 0 28px}
+.intro p:last-child{margin:.8rem 0 0}
+.price{border-left:1px solid var(--line);padding-left:20px;white-space:nowrap;color:var(--gold);font:normal clamp(1.6rem,4vw,2.5rem)/1 Georgia,serif}
+.price small{margin-top:.4rem;font:700 .74rem/1.4 'Trebuchet MS',sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.demo{background:var(--gold);color:var(--accent);border-radius:5px;padding:10px 13px;margin-bottom:18px;font-size:.9rem}
+.layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:clamp(16px,3vw,24px)}
+.stack{display:grid;gap:16px;min-width:0}
+.wheel-card{text-align:center;overflow:hidden}
+canvas{display:block;width:min(100%,365px);height:auto;margin:12px auto}
+.progress{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:12px 0 8px;text-align:left}
+.progress strong{font-size:1.35rem;white-space:nowrap}
+progress{display:block;width:100%;height:8px;accent-color:var(--gold);margin-bottom:14px}
+.slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.slots span{border:1px solid var(--line);border-radius:4px;padding:4px 0;color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
+.slots .paid{color:var(--gold);background:#3b3323}
+.slots .winning{background:var(--gold);color:var(--accent);border-color:var(--gold);font-weight:800}
+.selection{display:block;color:var(--gold);font:normal 2.4rem/1.1 Georgia,serif;margin-bottom:4px}
+.result{border:1px solid var(--gold);border-radius:5px;padding:12px;margin-top:14px}
+.result p{margin:0}
+label{display:block;font-size:.86rem;font-weight:700;margin-top:10px}
+input,button{font:inherit}
+input{display:block;width:100%;min-width:0;margin:4px 0 9px;padding:9px 11px;background:var(--ink);color:var(--text);border:1px solid var(--line);border-radius:5px}
+button{background:var(--gold);color:var(--accent);border:1px solid var(--gold);border-radius:5px;padding:9px 12px;font-weight:800;cursor:pointer;line-height:1.25}
+button.alt{background:transparent;color:var(--gold);border-color:var(--line)}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.code{display:block;color:var(--gold);font:700 clamp(.8rem,3.7vw,1rem)/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+.entry-status{padding:12px 0;border-top:1px solid var(--line);margin-top:12px}
+.status{font-size:.9rem;margin:9px 0 0}
+.status:empty{display:none}
+.error{color:var(--error)}
+details.card{margin-top:18px}
+summary{cursor:pointer;color:var(--gold)}
+details[open] summary{margin-bottom:12px}
+.host-row{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.host-row:last-child{border-bottom:0}
+.host-row p{margin:0}
+.host-row form{margin-top:4px}
+.host-row input,.host-auth input{max-width:26rem}
+@media(max-width:700px){main{padding-top:24px}.layout{grid-template-columns:1fr}.intro{gap:12px}.price{padding-left:12px}}
